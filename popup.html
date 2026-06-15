@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Tracker - Duplicate Tabs</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔄 Duplicate Tabs</h1>
+      <p class="subtitle">Click a tab to open • Click × to close</p>
+    </header>
+
+    <div class="filter-bar">
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search tabs..." 
+        class="search-input"
+      />
+      <button id="refreshBtn" class="refresh-btn" title="Refresh">
+        🔄
+      </button>
+    </div>
+
+    <div id="tabsList" class="tabs-list">
+      <div class="loading">Loading tabs...</div>
+    </div>
+
+    <div id="noDuplicates" class="no-duplicates" style="display: none;">
+      <div class="no-duplicates-icon">✓</div>
+      <p>No duplicate tabs found!</p>
+      <p class="subtitle">All your tabs are unique</p>
+    </div>
+
+    <footer>
+      <button id="clearDataBtn" class="clear-btn">
+        🗑️ Clear All Data
+      </button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
